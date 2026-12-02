@@ -8,3 +8,4 @@ pandas
 pillow
 streamlit-webrtc>=0.47
 av
+pyserial
