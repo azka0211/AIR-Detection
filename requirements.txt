@@ -1,0 +1,10 @@
+streamlit>=1.35
+ultralytics>=8.3
+torch>=2.1
+torchvision>=0.16
+opencv-python-headless>=4.8
+numpy
+pandas
+pillow
+streamlit-webrtc>=0.47
+av
